@@ -32,12 +32,6 @@ class _HorizontalPageState extends State<HorizontalPage> {
   }
 
   @override
-  void dispose() {
-    SystemChrome.setPreferredOrientations(DeviceOrientation.values);
-    super.dispose();
-  }
-
-  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
